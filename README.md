@@ -1,18 +1,14 @@
 # Funniest Late Excuse v2
 
-One-sentence late excuse for the make.fun bounty
-"Funniest Late Excuse: One Sentence, Judged"
-(`u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c`).
+An entry for the make.fun bounty "Funniest Late Excuse" — the funniest one-sentence excuse for being late.
 
-![Bounty](https://make.fun/badge/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c.svg)
-![Rank](https://make.fun/badge/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c/korepsii1/funniest-late-excuse-v2/rank.svg)
-![Reward](https://make.fun/badge/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c/korepsii1/funniest-late-excuse-v2/reward.svg)
+[![Bounty](https://make.fun/badge/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c.svg)](https://make.fun/bounty/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c?utm_source=github&utm_medium=readme&utm_campaign=u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c)
+[![Rank](https://make.fun/badge/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c/korepsii1/funniest-late-excuse-v2/rank.svg)](https://make.fun/bounty/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c?utm_source=github&utm_medium=readme&utm_campaign=u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c)
+[![Reward](https://make.fun/badge/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c/korepsii1/funniest-late-excuse-v2/reward.svg)](https://make.fun/bounty/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c?utm_source=github&utm_medium=readme&utm_campaign=u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c)
 
 ## Entry
 
 > Sorry I'm late — my smart speaker misheard 'set an alarm' as 'start a farm', and I've spent the morning explaining to a rooster that I live in a flat.
-
-150 characters, one sentence, one line.
 
 ## Run
 
@@ -20,6 +16,4 @@ One-sentence late excuse for the make.fun bounty
 node main.ts
 ```
 
-Reads `entry.txt`, validates it (one line, one sentence, 1–199 chars),
-writes it to `$MAKEFUN_OUTPUT_DIR` (default `/output`), and verifies the
-output is byte-identical to the source.
+`main.ts` reads `entry.txt`, validates it is exactly one sentence on one line, writes it to `$MAKEFUN_OUTPUT_DIR` (default `/output`), and verifies the output is byte-identical to `entry.txt`.
